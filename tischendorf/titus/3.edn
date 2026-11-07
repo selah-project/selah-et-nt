@@ -1,0 +1,265 @@
+{:lang :et,
+ :book :titus,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-21T01:54:32.098345697Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-13.11",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-21T01:54:32.098345697Z",
+  2 "2026-10-21T01:54:32.098345697Z",
+  3 "2026-10-21T01:54:32.098345697Z",
+  4 "2026-10-21T01:54:32.098345697Z",
+  5 "2026-10-21T01:54:32.098345697Z",
+  6 "2026-10-21T01:54:32.098345697Z",
+  7 "2026-10-21T01:54:32.098345697Z",
+  8 "2026-10-21T01:54:32.098345697Z",
+  9 "2026-10-21T01:54:32.098345697Z",
+  10 "2026-10-21T01:54:32.098345697Z",
+  11 "2026-10-21T01:54:32.098345697Z",
+  12 "2026-10-21T01:54:32.098345697Z",
+  13 "2026-10-21T01:54:32.098345697Z",
+  14 "2026-10-21T01:54:32.098345697Z",
+  15 "2026-10-21T01:54:32.098345697Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὑπομίμνῃσκε" "Meenuta"]
+   ["αὐτοὺς" "neid"]
+   ["ἀρχαῖς" "valitsustele"]
+   ["ἐξουσίαις" "võimudele"]
+   ["ὑποτάσσεσθαι," "alluma"]
+   ["πειθαρχεῖν," "kuulekaks olema"]
+   ["πρὸς" "kõikideks"]
+   ["πᾶν" "igaks"]
+   ["ἔργον" "teoks"]
+   ["ἀγαθὸν" "heaks"]
+   ["ἑτοίμους" "valmis"]
+   ["εἶναι," "olema"]],
+  2
+  [["μηδένα" "mitte kedagi"]
+   ["βλασφημεῖν," "julgust rääkima"]
+   ["ἀμάχους" "rahumeelseks"]
+   ["εἶναι," "olema"]
+   ["ἐπιεικεῖς," "leebe"]
+   ["πᾶσαν" "kogu"]
+   ["ἐνδεικνυμένους" "üles näidates"]
+   ["πραΰτητα" "süstakust"]
+   ["πρὸς" "kõikide"]
+   ["πάντας" "inimeste"]
+   ["ἀνθρώπους." "vastu"]],
+  3
+  [["ἦμεν" "Olime"]
+   ["γάρ" "sest"]
+   ["ποτε" "kord"]
+   ["καὶ" "ka"]
+   ["ἡμεῖς" "meie"]
+   ["ἀνόητοι," "mõistusetud"]
+   ["ἀπειθεῖς," "sõnumatud"]
+   ["πλανώμενοι," "ekslema pandud"]
+   ["δουλεύοντες" "orjades"]
+   ["ἐπιθυμίαις" "himudele"]
+   ["καὶ" "ja"]
+   ["ἡδοναῖς" "naudingutele"]
+   ["ποικίλαις," "mitmesugustele"]
+   ["ἐν" "in"]
+   ["κακίᾳ" "pahatahtlikkuses"]
+   ["καὶ" "ja"]
+   ["φθόνῳ" "kadeduses"]
+   ["διάγοντες," "veetes aega"]
+   ["στυγητοί," "vihatavad"]
+   ["μισοῦντες" "vihkades"]
+   ["ἀλλήλους." "teineteist"]],
+  4
+  [["ὅτε" "Kui"]
+   ["δὲ" "aga"]
+   ["ἡ" "[art.]"]
+   ["χρηστότης" "headus"]
+   ["καὶ" "ja"]
+   ["ἡ" "[art.]"]
+   ["φιλανθρωπία" "inimestearmastus"]
+   ["ἐπεφάνη" "saisseidis"]
+   ["τοῦ" "[art.]"]
+   ["σωτῆρος" "Päästja"]
+   ["ἡμῶν" "meie"]
+   ["θεοῦ," "Jumal"]],
+  5
+  [["οὐκ" "mitte"]
+   ["ἐξ" "välja"]
+   ["ἔργων" "tegedest"]
+   ["τῶν" "[art.]"]
+   ["ἐν" "õiguses"]
+   ["δικαιοσύνῃ" "mida"]
+   ["ἃ" "teeme"]
+   ["ἐποιήσαμεν" "meie"]
+   ["ἡμεῖς" "olid teinud"]
+   ["ἀλλὰ" "vaid"]
+   ["κατὰ" "vastavalt"]
+   ["τὸ" "[art.]"]
+   ["αὐτοῦ" "tema"]
+   ["ἔλεος" "halastusele"]
+   ["ἔσωσεν" "päästis"]
+   ["ἡμᾶς" "meid"]
+   ["διὰ" "läbi"]
+   ["λουτροῦ" "pesu"]
+   ["παλινγενεσίας" "uuestisünnist"]
+   ["καὶ" "ja"]
+   ["ἀνακαινώσεως" "uuendamisest"]
+   ["πνεύματος" "Vaimust"]
+   ["ἁγίου," "pühast"]],
+  6
+  [["οὗ" "keda"]
+   ["ἐξέχεεν" "valas"]
+   ["ἐφ'" "peale"]
+   ["ἡμᾶς" "meid"]
+   ["πλουσίως" "külluslikult"]
+   ["διὰ" "läbi"]
+   ["Ἰησοῦ" "Jeesuse"]
+   ["Χριστοῦ" "Kristuse"]
+   ["τοῦ" "meie"]
+   ["σωτῆρος" "Päästja"]
+   ["ἡμῶν," "meid"]],
+  7
+  [["ἵνα" "et"]
+   ["δικαιωθέντες" "õigeks saanud"]
+   ["τῇ" "selle"]
+   ["ἐκείνου" "tema"]
+   ["χάριτι" "armu"]
+   ["κληρονόμοι" "pärijad"]
+   ["γενηθῶμεν" "saaksime"]
+   ["κατ'" "lähtuvalt"]
+   ["ἐλπίδα" "loota"]
+   ["ζωῆς" "elu"]
+   ["αἰωνίου." "igavesest"]],
+  8
+  [["πιστὸς" "usaldusväärne"]
+   ["ὁ" "sõna"]
+   ["λόγος," "on"]
+   ["καὶ" "ja"]
+   ["περὶ" "üle"]
+   ["τούτων" "nendest"]
+   ["βούλομαί" "tahan"]
+   ["σε" "sind"]
+   ["διαβεβαιοῦσθαι," "kindlalt kinnitama"]
+   ["ἵνα" "et"]
+   ["φροντίζωσιν" "püüdleksid"]
+   ["καλῶν" "heidma"]
+   ["ἔργων" "headele"]
+   ["προΐστασθαι" "tegedele"]
+   ["οἱ" "ees"]
+   ["πεπιστευκότες" "usknud"]
+   ["θεῷ." "Jumalasse"]
+   ["ταῦτά" "need"]
+   ["ἐστιν" "on"]
+   ["καλὰ" "head"]
+   ["καὶ" "ja"]
+   ["ὠφέλιμα" "kasulikud"]
+   ["τοῖς" "inimestele"]
+   ["ἀνθρώποις·" "inimestele"]],
+  9
+  [["μωρὰς" "rumalad"]
+   ["δὲ" "aga"]
+   ["ζητήσεις" "vaidlused"]
+   ["καὶ" "ja"]
+   ["γενεαλογίας" "sugupuud"]
+   ["καὶ" "ja"]
+   ["ἔριν" "tülid"]
+   ["καὶ" "ja"]
+   ["μάχας" "kaklused"]
+   ["νομικὰς" "seaduslikud"]
+   ["περιΐστασο," "hoiu end eemale"]
+   ["εἰσὶν" "on"]
+   ["γὰρ" "sest"]
+   ["ἀνωφελεῖς" "kasutud"]
+   ["καὶ" "ja"]
+   ["μάταιοι." "asjatud"]],
+  10
+  [["αἱρετικὸν" "lõhekitkuva"]
+   ["ἄνθρωπον" "inimese"]
+   ["μετὰ" "pärast"]
+   ["μίαν" "üht"]
+   ["καὶ" "ja"]
+   ["δευτέραν" "teist"]
+   ["νουθεσίαν" "noomimist"]
+   ["παραιτοῦ," "hoiu eemale"]],
+  11
+  [["εἰδὼς" "teades"]
+   ["ὅτι" "et"]
+   ["ἐξέστραπται" "on ära pöördunud"]
+   ["ὁ" "[art.]"]
+   ["τοιοῦτος" "selltoline"]
+   ["καὶ" "ja"]
+   ["ἁμαρτάνει," "teeb pattu"]
+   ["ὢν" "olles"]
+   ["αὐτοκατάκριτος." "iseenda poolt hukka mõistetud"]],
+  12
+  [["Ὅταν" "Kui"]
+   ["πέμψω" "saadan"]
+   ["Ἀρτεμᾶν" "Artemase"]
+   ["πρὸς" "juurde"]
+   ["σὲ" "sind"]
+   ["ἢ" "või"]
+   ["Τυχικόν," "Tuhikose"]
+   ["σπούδασον" "püüdle"]
+   ["ἐλθεῖν" "tulla"]
+   ["πρός" "juurde"]
+   ["με" "mind"]
+   ["εἰς" "sse"]
+   ["Νικόπολιν," "Nikopolisse"]
+   ["ἐκεῖ" "sinna"]
+   ["γὰρ" "sest"]
+   ["κέκρικα" "olen otsustanud"]
+   ["παραχειμάσαι." "talvituda"]],
+  13
+  [["Ζηνᾶν" "Zenase"]
+   ["τὸν" "[art.]"]
+   ["νομικὸν" "seadusetundja"]
+   ["καὶ" "ja"]
+   ["Ἀπολλῶν" "Apollose"]
+   ["σπουδαίως" "agaralt"]
+   ["πρόπεμψον," "saata teele"]
+   ["ἵνα" "et"]
+   ["μηδὲν" "mitte miski"]
+   ["αὐτοῖς" "neil"]
+   ["λείπῃ." "puudu jääks"]],
+  14
+  [["μανθανέτωσαν" "õppigu"]
+   ["δὲ" "aga"]
+   ["καὶ" "ka"]
+   ["οἱ" "[art.]"]
+   ["ἡμέτεροι" "meie"]
+   ["καλῶν" "headesse"]
+   ["ἔργων" "tegudesse"]
+   ["προΐστασθαι" "juhtima"]
+   ["εἰς" "k"]
+   ["τὰς" "[art.]"]
+   ["ἀναγκαίας" "vajalike"]
+   ["χρείας," "vajaduste"]
+   ["ἵνα" "et"]
+   ["μὴ" "ei"]
+   ["ὦσιν" "oleksid"]
+   ["ἄκαρποι." "viljatud"]],
+  15
+  [["Ἀσπάζονταί" "Tervitavad"]
+   ["σε" "sind"]
+   ["οἱ" "[art.]"]
+   ["μετ'" "koos"]
+   ["ἐμοῦ" "minuga"]
+   ["πάντες." "kõik"]
+   ["ἄσπασαι" "Tervita"]
+   ["τοὺς" "[art.]"]
+   ["φιλοῦντας" "armastavaid"]
+   ["ἡμᾶς" "meid"]
+   ["ἐν" "usus"]
+   ["πίστει." "usu"]
+   ["Ἡ" "[art.]"]
+   ["χάρις" "armu"]
+   ["μετὰ" "koos"]
+   ["πάντων" "kõigi"]
+   ["ὑμῶν." "teie"]]}}
